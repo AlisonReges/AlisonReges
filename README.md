@@ -47,15 +47,15 @@ Desenvolvedor de sistemas fullstack, de João Pessoa, focado em desenvolvimento 
 
 Estou construindo produtos web próprios para comercialização. O código fica em repositórios privados durante o desenvolvimento; cada produto ganha sua página pública de apresentação, sem exposição do código-fonte.
 
-Quer conhecer os produtos em desenvolvimento ou entrar na lista de interessados do lançamento? Me chama no [LinkedIn](https://br.linkedin.com/in/alison-reges-da-silva-06270b239) ou no e-mail abaixo.
+Quer conhecer os produtos em desenvolvimento ou entrar na lista de interessados do lançamento? Me chama no [LinkedIn](https://www.linkedin.com/in/alison-reges-06270b239) ou no e-mail abaixo.
 
 ## Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://br.linkedin.com/in/alison-reges-da-silva-06270b239)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alison-reges-06270b239)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alisonreges@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AlisonReges)
 
-- LinkedIn: [linkedin.com/in/alison-reges-da-silva](https://br.linkedin.com/in/alison-reges-da-silva-06270b239)
+- LinkedIn: [linkedin.com/in/alison-reges-06270b239](https://www.linkedin.com/in/alison-reges-06270b239)
 - E-mail: [alisonreges@gmail.com](mailto:alisonreges@gmail.com)
 
 ---
