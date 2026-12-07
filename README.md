@@ -49,19 +49,6 @@ Estou construindo produtos web próprios para comercialização. O código fica 
 
 Quer conhecer os produtos em desenvolvimento ou entrar na lista de interessados do lançamento? Me chama no [LinkedIn](https://br.linkedin.com/in/alison-reges-da-silva-06270b239) ou no e-mail abaixo.
 
-## Estatísticas
-
-<div align="center">
-
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=AlisonReges&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br)
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=AlisonReges&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br)
-
-![Sequência de contribuições](https://streak-stats.demolab.com?user=AlisonReges&theme=tokyonight&hide_border=true&locale=pt_BR)
-
-![Cobrinha das contribuições](https://raw.githubusercontent.com/AlisonReges/AlisonReges/output/github-contribution-grid-snake-dark.svg)
-
-</div>
-
 ## Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://br.linkedin.com/in/alison-reges-da-silva-06270b239)
