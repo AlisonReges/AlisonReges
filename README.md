@@ -14,7 +14,6 @@ Desenvolvedor de sistemas fullstack, de João Pessoa, focado em desenvolvimento 
 - 💻 Desenvolvimento web fullstack: interfaces com React, APIs com Node.js e dados em MySQL
 - 🐳 Ambientes reproduzíveis com Docker, do desenvolvimento à entrega
 - 🚀 Desenvolvendo produtos web próprios, do MVP à comercialização
-- 🚚 Atualmente finalizando o **Mais Entregas**, sistema de gestão de entregas e rotas
 - 🌐 Meu site portfólio está em desenvolvimento em [alisonreges.github.io](https://alisonreges.github.io)
 
 ## Stack
@@ -48,16 +47,7 @@ Desenvolvedor de sistemas fullstack, de João Pessoa, focado em desenvolvimento 
 
 Estou construindo produtos web próprios para comercialização. O código fica em repositórios privados durante o desenvolvimento; cada produto ganha sua página pública de apresentação, sem exposição do código-fonte.
 
-### 🚚 Mais Entregas — em finalização
-
-Sistema para gerenciamento de entregas e acompanhamento de rotas, pensado para lojas, distribuidoras e operações com entregadores próprios.
-
-- **Problema:** operações de entrega controladas no papel, em grupos de mensagens e planilhas — sem visão do que está pendente, em rota ou concluído.
-- **Solução:** painel operacional em tempo real, mapa da frota ao vivo com GPS, atribuição de entregadores, comprovação de entrega com foto e histórico completo, relatórios de desempenho com exportação CSV e equipe com permissões por função (administrador, vendedor e entregador), com a identidade visual da empresa no sistema.
-- **Status:** em finalização · lançamento em breve
-- **Stack:** React · TypeScript · Node.js · MySQL · Docker
-
-Quer conhecer o Mais Entregas ou entrar na lista de interessados do lançamento? Me chama no [LinkedIn](https://br.linkedin.com/in/alison-reges-da-silva-06270b239) ou no e-mail abaixo.
+Quer conhecer os produtos em desenvolvimento ou entrar na lista de interessados do lançamento? Me chama no [LinkedIn](https://br.linkedin.com/in/alison-reges-da-silva-06270b239) ou no e-mail abaixo.
 
 ## Estatísticas
 
